@@ -7,6 +7,7 @@ The original Internet Downloader code is MIT-licensed under LICENSE. That licens
 | Go 1.27.3 runtime/stdlib | Native application/installer | Go BSD-style notice retained |
 | Walk + win | Native Windows controls/API | Upstream BSD notices retained |
 | go-sqlite3 | SQLite CGO driver | MIT driver notice; SQLite retains its own public-domain status |
+| MCF Gthread 2.0.ga | Thread runtime statically linked by MinGW-Builds GCC 15.1.0 (x86_64-mcf-seh-rev0) | LGPL-3.0-or-later with GCC Runtime Library Exception 3.1. [Upstream source](https://github.com/lhmouse/mcfgthread) and notices in `licenses/` |
 | golang.org/x/sys | Windows platform APIs | BSD-style notice retained |
 | wireguard-go + netstack | In-process WireGuard protocol and virtual network adapter | Upstream MIT license retained; pinned in go.mod/go.sum |
 | gVisor | Private userspace TCP/IP stack | Apache-2.0 license and upstream notices retained |
