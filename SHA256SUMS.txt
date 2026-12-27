@@ -1,3 +1,3 @@
-bab896b33f85730fb16402fec182851b3bb1f0d0b45f78382b44114ce7938d36  InternetDownloader-Setup-0.2.16-unsigned.exe
-55380534fadc7e274755c9bdb8909116bd06d860f8e1c837c0314568bdeb7a91  InternetDownloader-0.2.16-portable.zip
-787cfd7437819e33a96595002e85f166add1bd1330d481fed3509a15bffd8c74  InternetDownloader-Chromium-0.2.16.zip
+d607901f3415f6410cb88ca4c589cbb4656abaec34f06150edb55d57d13e317a  InternetDownloader-Setup-0.2.17-unsigned.exe
+40af66f40b3d41b15fc1dd875cd1a47cca3811d4fca3374e94b545933b071170  InternetDownloader-0.2.17-portable.zip
+4ec7fde33896f6c108fde839981c1683358d1a96932e171793a4273baa749fe5  InternetDownloader-Chromium-0.2.17.zip
