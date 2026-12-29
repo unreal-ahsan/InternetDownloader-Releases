@@ -6,9 +6,9 @@ A native Windows download manager with segmented downloads, resume, video qualit
 
 | File | Use |
 |---|---|
-| `InternetDownloader-Setup-0.2.17-unsigned.exe` | Installer for Windows x64 |
-| `InternetDownloader-0.2.17-portable.zip` | Portable version, no install needed |
-| `InternetDownloader-Chromium-0.2.17.zip` | Browser companion for Chrome, Edge and Brave |
+| `InternetDownloader-Setup-0.2.18-unsigned.exe` | Installer for Windows x64 |
+| `InternetDownloader-0.2.18-portable.zip` | Portable version, no install needed |
+| `InternetDownloader-Chromium-0.2.18.zip` | Browser companion for Chrome, Edge and Brave |
 
 Check your download against `SHA256SUMS.txt`.
 
@@ -19,6 +19,7 @@ From 0.2.7 on, an installed copy updates itself from this page. Each release car
 - Up to eight connections per download, with resume after interruptions
 - Expired video links are renewed for the same quality, and large videos continue from the last saved piece
 - Download button on video pages, with a quality list right under it; drag it out of the way and it stays put on that site
+- Save image button on photos you point at, which saves the largest version the page offers
 - Run 1 to 8 downloads at once, with priorities, schedules, pause and resume
 - HLS and DASH video assembly, including separate video and audio tracks
 - Built-in WireGuard VPN for this app only, with no Windows adapter, service or route changes
